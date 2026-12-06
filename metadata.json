@@ -1,0 +1,6 @@
+{
+  "name": "Kadencia — Garmin Spánok a Tréningová Záťaž",
+  "description": "Analytický prehľad spánkových fáz, HRV, regenerácie a tréningovej záťaže (ACWR) prepojený s Garmin Connect.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
